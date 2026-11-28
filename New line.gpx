@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>New line</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>New line</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.163422" lon="-2.155355">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:24:42.000Z</time>
+      </trkpt>
+      <trkpt lat="53.163535" lon="-2.155297">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:24:47.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163611" lon="-2.155207">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:24:55.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163701" lon="-2.155193">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:25:02.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163759" lon="-2.155050">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:25:09.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163826" lon="-2.154944">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:25:17.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163842" lon="-2.154782">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:25:24.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163842" lon="-2.154620">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:25:40.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163891" lon="-2.154485">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:25:52.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163967" lon="-2.154388">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:26:01.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164038" lon="-2.154273">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:26:15.998Z</time>
+      </trkpt>
+      <trkpt lat="53.164042" lon="-2.154105">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:26:37.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164113" lon="-2.153983">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:26:45.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164184" lon="-2.153863">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:26:56.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164281" lon="-2.153810">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:27:05.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164372" lon="-2.153694">
+        <ele>229.816502</ele>
+        <time>2026-07-08T15:27:14.999Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

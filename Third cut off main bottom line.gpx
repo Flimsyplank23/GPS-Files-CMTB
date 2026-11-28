@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Third cut off main bottom line</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>Third cut off main bottom line</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.163468" lon="-2.155299">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:31:27.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163535" lon="-2.155170">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:31:31.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163603" lon="-2.155066">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:31:44.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163628" lon="-2.154920">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:32:08.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163637" lon="-2.154768">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:32:20.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163648" lon="-2.154600">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:32:30.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163697" lon="-2.154439">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:32:41.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163695" lon="-2.154263">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:32:49.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163734" lon="-2.154119">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:32:59.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163741" lon="-2.153946">
+        <ele>229.104472</ele>
+        <time>2026-07-08T15:33:10.999Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

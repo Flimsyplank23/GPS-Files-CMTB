@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Bottom tech line</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>Bottom tech line</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.163060" lon="-2.154568">
+        <ele>228.578302</ele>
+        <time>2026-07-08T15:15:33.022Z</time>
+      </trkpt>
+      <trkpt lat="53.163002" lon="-2.154717">
+        <ele>228.578302</ele>
+        <time>2026-07-08T15:15:43.000Z</time>
+      </trkpt>
+      <trkpt lat="53.162916" lon="-2.154830">
+        <ele>228.578302</ele>
+        <time>2026-07-08T15:15:48.000Z</time>
+      </trkpt>
+      <trkpt lat="53.162818" lon="-2.154789">
+        <ele>228.578302</ele>
+        <time>2026-07-08T15:15:59.000Z</time>
+      </trkpt>
+      <trkpt lat="53.162726" lon="-2.154829">
+        <ele>228.578302</ele>
+        <time>2026-07-08T15:16:04.000Z</time>
+      </trkpt>
+      <trkpt lat="53.162619" lon="-2.154799">
+        <ele>228.578302</ele>
+        <time>2026-07-08T15:16:14.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Path back from blue</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>Path back from blue</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.166173" lon="-2.150614">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:32.000Z</time>
+      </trkpt>
+      <trkpt lat="53.166144" lon="-2.150802">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:34.999Z</time>
+      </trkpt>
+      <trkpt lat="53.166138" lon="-2.150968">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:36.999Z</time>
+      </trkpt>
+      <trkpt lat="53.166125" lon="-2.151172">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:38.999Z</time>
+      </trkpt>
+      <trkpt lat="53.166107" lon="-2.151381">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:40.999Z</time>
+      </trkpt>
+      <trkpt lat="53.166068" lon="-2.151541">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:42.999Z</time>
+      </trkpt>
+      <trkpt lat="53.166016" lon="-2.151732">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:44.999Z</time>
+      </trkpt>
+      <trkpt lat="53.165981" lon="-2.151880">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:47.999Z</time>
+      </trkpt>
+      <trkpt lat="53.165914" lon="-2.152046">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:51.999Z</time>
+      </trkpt>
+      <trkpt lat="53.165804" lon="-2.152199">
+        <ele>275.516464</ele>
+        <time>2026-07-08T14:31:54.999Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

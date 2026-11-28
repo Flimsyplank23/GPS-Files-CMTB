@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Berm line</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>Berm line</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.165402" lon="-2.152439">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:00:49.026Z</time>
+      </trkpt>
+      <trkpt lat="53.165304" lon="-2.152388">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:00:56.000Z</time>
+      </trkpt>
+      <trkpt lat="53.165191" lon="-2.152462">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:00.000Z</time>
+      </trkpt>
+      <trkpt lat="53.165085" lon="-2.152407">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:04.000Z</time>
+      </trkpt>
+      <trkpt lat="53.165023" lon="-2.152282">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:06.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164950" lon="-2.152154">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:11.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164907" lon="-2.152004">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:15.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164855" lon="-2.151876">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:19.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164761" lon="-2.151880">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:22.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164703" lon="-2.152025">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:25.999Z</time>
+      </trkpt>
+      <trkpt lat="53.164654" lon="-2.152156">
+        <ele>255.800664</ele>
+        <time>2026-07-08T15:01:29.999Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

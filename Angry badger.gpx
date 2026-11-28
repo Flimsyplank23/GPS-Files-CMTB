@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Angry badger</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>Angry badger</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.163244" lon="-2.154644">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:22:08.027Z</time>
+      </trkpt>
+      <trkpt lat="53.163236" lon="-2.154809">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:22:19.000Z</time>
+      </trkpt>
+      <trkpt lat="53.163253" lon="-2.154956">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:22:39.000Z</time>
+      </trkpt>
+      <trkpt lat="53.163180" lon="-2.155059">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:22:49.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163150" lon="-2.155208">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:23:07.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163061" lon="-2.155277">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:23:12.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163147" lon="-2.155331">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:23:28.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163239" lon="-2.155360">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:23:43.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163335" lon="-2.155373">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:23:55.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163437" lon="-2.155420">
+        <ele>225.904851</ele>
+        <time>2026-07-08T15:24:05.998Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

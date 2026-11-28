@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Path to bottom trails</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>Path to bottom trails</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.165704" lon="-2.152292">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:58:49.003Z</time>
+      </trkpt>
+      <trkpt lat="53.165602" lon="-2.152318">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:58:57.001Z</time>
+      </trkpt>
+      <trkpt lat="53.165526" lon="-2.152438">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:00.001Z</time>
+      </trkpt>
+      <trkpt lat="53.165433" lon="-2.152561">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:03.001Z</time>
+      </trkpt>
+      <trkpt lat="53.165324" lon="-2.152654">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:06.001Z</time>
+      </trkpt>
+      <trkpt lat="53.165227" lon="-2.152784">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:09.001Z</time>
+      </trkpt>
+      <trkpt lat="53.165148" lon="-2.152970">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:12.000Z</time>
+      </trkpt>
+      <trkpt lat="53.165086" lon="-2.153083">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:14.000Z</time>
+      </trkpt>
+      <trkpt lat="53.165006" lon="-2.153193">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:17.000Z</time>
+      </trkpt>
+      <trkpt lat="53.164928" lon="-2.153275">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:22.000Z</time>
+      </trkpt>
+      <trkpt lat="53.164858" lon="-2.153444">
+        <ele>263.949687</ele>
+        <time>2026-07-08T14:59:28.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

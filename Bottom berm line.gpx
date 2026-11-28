@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Bottom berm line</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>Bottom berm line</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.163226" lon="-2.154625">
+        <ele>230.141766</ele>
+        <time>2026-07-08T15:13:19.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163122" lon="-2.154654">
+        <ele>230.141766</ele>
+        <time>2026-07-08T15:13:24.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163012" lon="-2.154660">
+        <ele>230.141766</ele>
+        <time>2026-07-08T15:13:27.998Z</time>
+      </trkpt>
+      <trkpt lat="53.162912" lon="-2.154669">
+        <ele>230.141766</ele>
+        <time>2026-07-08T15:13:33.999Z</time>
+      </trkpt>
+      <trkpt lat="53.162806" lon="-2.154713">
+        <ele>230.141766</ele>
+        <time>2026-07-08T15:13:36.999Z</time>
+      </trkpt>
+      <trkpt lat="53.162718" lon="-2.154755">
+        <ele>230.141766</ele>
+        <time>2026-07-08T15:13:38.999Z</time>
+      </trkpt>
+      <trkpt lat="53.162637" lon="-2.154839">
+        <ele>230.141766</ele>
+        <time>2026-07-08T15:13:40.999Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

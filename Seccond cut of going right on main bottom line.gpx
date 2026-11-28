@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gpx version="1.1" creator="https://www.komoot.de" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Seccond cut of going right on main bottom line</name>
+    <author>
+      <link href="https://www.komoot.de">
+        <text>komoot</text>
+        <type>text/html</type>
+      </link>
+    </author>
+  </metadata>
+  <trk>
+    <name>Seccond cut of going right on main bottom line</name>
+    <type>mtb</type>
+    <trkseg>
+      <trkpt lat="53.164036" lon="-2.153854">
+        <ele>238.380117</ele>
+        <time>2026-07-08T15:34:19.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163999" lon="-2.153996">
+        <ele>238.380117</ele>
+        <time>2026-07-08T15:34:29.998Z</time>
+      </trkpt>
+      <trkpt lat="53.164008" lon="-2.154155">
+        <ele>238.380117</ele>
+        <time>2026-07-08T15:34:45.998Z</time>
+      </trkpt>
+      <trkpt lat="53.163992" lon="-2.154303">
+        <ele>238.380117</ele>
+        <time>2026-07-08T15:35:14.999Z</time>
+      </trkpt>
+      <trkpt lat="53.163911" lon="-2.154385">
+        <ele>238.380117</ele>
+        <time>2026-07-08T15:35:24.999Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
